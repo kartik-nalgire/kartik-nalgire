@@ -1,3 +1,5 @@
+
+
 # 💫 About Me:
 🎓 Pursuing B.Tech in Computer Science Engineering.<br><br>🏫 Pimpri Chinchwad University, Pune.<br><br>💡 Interested in Software Development and Full Stack Development.<br><br>🌱 Currently improving my programming and problem-solving skills.<br><br>🔭 Working on practical projects using Python and Machine Learning.<br><br>🚀 Exploring modern web development technologies.<br><br>🤝 Open to learning opportunities, internships, and collaboration.
 
